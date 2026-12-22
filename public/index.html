@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TallerMecánico 360</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">TallerMecánico 360</div>
+    <span class="badge">Modo Sandbox · Costo $0</span>
+  </header>
+  <main>
+    <div class="grid-2">
+      <section class="card">
+        <h2>1. Catálogo de Repuestos y Compra (Pago Sandbox)</h2>
+        <div id="parts-list" class="parts-grid"></div>
+
+        <div id="checkout-box" class="checkout-box">
+          <h3>Datos de la compra y repuestos a llevar</h3>
+          <div id="cart-summary" class="cart-detail">Selecciona repuestos del catálogo para ver el detalle.</div>
+          <form id="order-form">
+            <input id="o-name" placeholder="Nombre del cliente" required />
+            <input id="o-email" type="email" placeholder="Correo ingresado (notificación va a tu correo)" required />
+            <input id="o-plate" placeholder="Patente / Placa del vehículo (ej. POT-482)" required />
+            <textarea id="o-notes" rows="2" placeholder="Observaciones o síntomas del vehículo (opcional)"></textarea>
+            <input id="o-card" placeholder="Tarjeta prueba (ej. 4242)" maxlength="19" />
+            <button type="submit">Confirmar Compra y Pago (Sandbox)</button>
+          </form>
+          <div id="order-msg" class="msg"></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Agendar Diagnóstico y Notificación por Correo</h2>
+        <form id="appt-form">
+          <input id="a-name" placeholder="Nombre del propietario" required />
+          <input id="a-email" type="email" placeholder="Correo de confirmación" required />
+          <input id="a-plate" placeholder="Patente / Placa (ej. POT-482)" required />
+          <textarea id="a-symptoms" rows="3" placeholder="Describe ruidos, frenos, humo o fallas..." required></textarea>
+          <button type="submit">Agendar Cita y Enviar Confirmación</button>
+        </form>
+        <div id="appt-msg" class="msg"></div>
+      </section>
+    </div>
+
+    <div class="grid-2">
+      <section class="card">
+        <h2>Órdenes y Pagos Registrados</h2>
+        <div id="orders-log"></div>
+      </section>
+      <section class="card">
+        <h2>Correos Enviados (Verificación de Compra)</h2>
+        <div id="email-log"></div>
+      </section>
+    </div>
+  </main>
+  <script src="/js/app.js"></script>
+</body>
+</html>

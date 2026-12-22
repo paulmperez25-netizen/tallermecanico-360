@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="110" viewBox="0 0 160 110">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="110" rx="12" fill="#0f172a"/>
+  <rect x="5" y="5" width="150" height="100" rx="9" fill="none" stroke="url(#g)" stroke-width="2"/>
+  <rect x="64" y="22" width="32" height="36" rx="6" fill="#ca8a04" opacity="0.85"/><rect x="73" y="15" width="14" height="8" rx="2" fill="#facc15"/>
+  <rect x="8" y="68" width="144" height="30" rx="6" fill="#1e293b"/>
+  <text x="80" y="87" text-anchor="middle" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700">Aceite Sintético 5W-30</text>
+</svg>

@@ -1,0 +1,386 @@
+{
+  "parts": [
+    {
+      "id": 1,
+      "sku": "FR-101",
+      "name": "Pastillas de Freno Cerámicas",
+      "category": "Frenos",
+      "price": 45,
+      "stock": 9,
+      "image": "/images/pastillas.svg"
+    },
+    {
+      "id": 2,
+      "sku": "AC-204",
+      "name": "Aceite Sintético 5W-30 (4L)",
+      "category": "Lubricantes",
+      "price": 38.5,
+      "stock": 20,
+      "image": "/images/aceite.svg"
+    },
+    {
+      "id": 3,
+      "sku": "BU-309",
+      "name": "Kit Bujías Iridium (x4)",
+      "category": "Encendido",
+      "price": 52,
+      "stock": 8,
+      "image": "/images/bujias.svg"
+    },
+    {
+      "id": 4,
+      "sku": "FI-412",
+      "name": "Filtro de Aire Alto Flujo",
+      "category": "Filtración",
+      "price": 24,
+      "stock": 15,
+      "image": "/images/filtro.svg"
+    },
+    {
+      "id": 5,
+      "sku": "DI-501",
+      "name": "Discos de Freno Ventilados",
+      "category": "Frenos",
+      "price": 78,
+      "stock": 10,
+      "image": "/images/discos.svg"
+    },
+    {
+      "id": 6,
+      "sku": "FO-502",
+      "name": "Filtro de Aceite Blindado",
+      "category": "Filtración",
+      "price": 14.5,
+      "stock": 25,
+      "image": "/images/filtro_aceite.svg"
+    },
+    {
+      "id": 7,
+      "sku": "BA-503",
+      "name": "Batería 12V 65Ah Libre Mantenimiento",
+      "category": "Eléctrico",
+      "price": 115,
+      "stock": 6,
+      "image": "/images/bateria.svg"
+    },
+    {
+      "id": 8,
+      "sku": "CO-504",
+      "name": "Correa de Distribución Reforzada",
+      "category": "Motor",
+      "price": 49,
+      "stock": 12,
+      "image": "/images/correa.svg"
+    },
+    {
+      "id": 9,
+      "sku": "BO-505",
+      "name": "Bomba de Agua Automotriz",
+      "category": "Refrigeración",
+      "price": 64,
+      "stock": 9,
+      "image": "/images/bomba_agua.svg"
+    },
+    {
+      "id": 10,
+      "sku": "AM-506",
+      "name": "Amortiguadores Delanteros (Par)",
+      "category": "Suspensión",
+      "price": 132,
+      "stock": 7,
+      "image": "/images/amortiguadores.svg"
+    },
+    {
+      "id": 11,
+      "sku": "RO-507",
+      "name": "Rodamiento de Masa / Rueda",
+      "category": "Suspensión",
+      "price": 42,
+      "stock": 16,
+      "image": "/images/rodamiento.svg"
+    },
+    {
+      "id": 12,
+      "sku": "EM-508",
+      "name": "Kit de Embrague Completo",
+      "category": "Transmisión",
+      "price": 168,
+      "stock": 5,
+      "image": "/images/embrague.svg"
+    },
+    {
+      "id": 13,
+      "sku": "TE-509",
+      "name": "Termostato con Empaque",
+      "category": "Refrigeración",
+      "price": 21,
+      "stock": 18,
+      "image": "/images/termostato.svg"
+    },
+    {
+      "id": 14,
+      "sku": "AL-510",
+      "name": "Alternador 12V 110A",
+      "category": "Eléctrico",
+      "price": 145,
+      "stock": 4,
+      "image": "/images/alternador.svg"
+    },
+    {
+      "id": 15,
+      "sku": "LI-511",
+      "name": "Refrigerante Concentrado Verde (4L)",
+      "category": "Fluidos",
+      "price": 26.5,
+      "stock": 22,
+      "image": "/images/refrigerante.svg"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1797968657871,
+      "code": "TM-CITA-4902",
+      "customer_name": "Evaluacion Ingeniero",
+      "customer_email": "paulmperez25@gmail.com",
+      "vehicle_plate": "POT-482",
+      "symptoms": "Ruido al frenar y leve vibración en el volante",
+      "ai_summary": "Prioridad media | Áreas sugeridas: Sistema de frenos / discos, Suspensión / tren delantero.",
+      "created_at": "2026-12-22T19:44:17.871Z"
+    },
+    {
+      "id": 1797967880152,
+      "code": "TM-CITA-1974",
+      "customer_name": "Misael Mamani",
+      "customer_email": "paulmperez25@gmail.com",
+      "vehicle_plate": "POT-914",
+      "symptoms": "Ruido al frenar y leve vibración en el volante",
+      "ai_summary": "Prioridad media | Áreas sugeridas: Sistema de frenos / discos, Suspensión / tren delantero.",
+      "created_at": "2026-12-22T19:31:20.152Z"
+    },
+    {
+      "id": 1797938037949,
+      "code": "TM-CITA-9917",
+      "customer_name": "Paul Perez",
+      "customer_email": "paulmperez25@gmail.com",
+      "vehicle_plate": "POT-482",
+      "symptoms": "Ruido al frenar y leve vibración en el volante",
+      "ai_summary": "Prioridad media | Áreas sugeridas: Sistema de frenos / discos, Suspensión / tren delantero.",
+      "created_at": "2026-12-22T11:13:57.949Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1797968600470,
+      "folio": "TM-ORD-17863",
+      "customer_name": "Evaluacion Ingeniero",
+      "customer_email": "cliente@ejemplo.com",
+      "vehicle_plate": "POT-482",
+      "notes": "Prueba manual",
+      "items": [
+        {
+          "sku": "FR-101",
+          "name": "Pastillas de Freno Cerámicas",
+          "qty": 1,
+          "subtotal": 45
+        }
+      ],
+      "total": 45,
+      "status": "PAID_SANDBOX",
+      "created_at": "2026-12-22T19:43:20.470Z"
+    },
+    {
+      "id": 1797967826812,
+      "folio": "TM-ORD-52880",
+      "customer_name": "Misael Mamani",
+      "customer_email": "misael.prueba@ejemplo.com",
+      "vehicle_plate": "POT-914",
+      "notes": "Cambio de aceite y revisión de frenos",
+      "items": [
+        {
+          "sku": "CO-504",
+          "name": "Correa de Distribución Reforzada",
+          "qty": 1,
+          "subtotal": 49
+        }
+      ],
+      "total": 49,
+      "status": "PAID_SANDBOX",
+      "created_at": "2026-12-22T19:30:26.812Z"
+    },
+    {
+      "id": 1797967825201,
+      "folio": "TM-ORD-66422",
+      "customer_name": "Misael Mamani",
+      "customer_email": "misael.prueba@ejemplo.com",
+      "vehicle_plate": "POT-914",
+      "notes": "Cambio de aceite y revisión de frenos",
+      "items": [
+        {
+          "sku": "CO-504",
+          "name": "Correa de Distribución Reforzada",
+          "qty": 1,
+          "subtotal": 49
+        }
+      ],
+      "total": 49,
+      "status": "PAID_SANDBOX",
+      "created_at": "2026-12-22T19:30:25.201Z"
+    },
+    {
+      "id": 1797937929894,
+      "folio": "TM-ORD-42714",
+      "customer_name": "Paul Perez",
+      "customer_email": "cliente@ejemplo.com",
+      "vehicle_plate": "POT-482",
+      "notes": "Cambio preventivo",
+      "items": [
+        {
+          "sku": "FR-101",
+          "name": "Pastillas de Freno Cerámicas",
+          "qty": 1,
+          "subtotal": 45
+        }
+      ],
+      "total": 45,
+      "status": "PAID_SANDBOX",
+      "created_at": "2026-12-22T11:12:09.894Z"
+    },
+    {
+      "id": 1797937925996,
+      "folio": "TM-ORD-37111",
+      "customer_name": "Paul Perez",
+      "customer_email": "cliente@ejemplo.com",
+      "vehicle_plate": "POT-482",
+      "notes": "Cambio preventivo",
+      "items": [
+        {
+          "sku": "FR-101",
+          "name": "Pastillas de Freno Cerámicas",
+          "qty": 1,
+          "subtotal": 45
+        }
+      ],
+      "total": 45,
+      "status": "PAID_SANDBOX",
+      "created_at": "2026-12-22T11:12:05.996Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1797968600471,
+      "order_folio": "TM-ORD-17863",
+      "provider": "SANDBOX_CARD",
+      "reference_code": "SBX-68600470",
+      "card_last4": "4242",
+      "amount": 45,
+      "status": "APPROVED",
+      "created_at": "2026-12-22T19:43:20.470Z"
+    },
+    {
+      "id": 1797967826813,
+      "order_folio": "TM-ORD-52880",
+      "provider": "SANDBOX_CARD",
+      "reference_code": "SBX-67826812",
+      "card_last4": "4242",
+      "amount": 49,
+      "status": "APPROVED",
+      "created_at": "2026-12-22T19:30:26.812Z"
+    },
+    {
+      "id": 1797967825203,
+      "order_folio": "TM-ORD-66422",
+      "provider": "SANDBOX_CARD",
+      "reference_code": "SBX-67825201",
+      "card_last4": "4242",
+      "amount": 49,
+      "status": "APPROVED",
+      "created_at": "2026-12-22T19:30:25.202Z"
+    },
+    {
+      "id": 1797937929895,
+      "order_folio": "TM-ORD-42714",
+      "provider": "SANDBOX_CARD",
+      "reference_code": "SBX-37929894",
+      "card_last4": "4242",
+      "amount": 45,
+      "status": "APPROVED",
+      "created_at": "2026-12-22T11:12:09.894Z"
+    },
+    {
+      "id": 1797937925997,
+      "order_folio": "TM-ORD-37111",
+      "provider": "SANDBOX_CARD",
+      "reference_code": "SBX-37925996",
+      "card_last4": "4242",
+      "amount": 45,
+      "status": "APPROVED",
+      "created_at": "2026-12-22T11:12:05.996Z"
+    }
+  ],
+  "email_logs": [
+    {
+      "id": 1797968664322.65,
+      "to": "paulmperez25@gmail.com",
+      "subject": "Confirmación de diagnóstico TM-CITA-4902 — TallerMecánico 360",
+      "status": "SENT_SMTP",
+      "detail": "Correo enviado realmente vía SMTP.",
+      "created_at": "2026-12-22T19:44:24.322Z"
+    },
+    {
+      "id": 1797968605415.9133,
+      "to": "paulmperez25@gmail.com",
+      "subject": "[COMPRA] TM-ORD-17863 — $45.00",
+      "status": "SENT_SMTP",
+      "detail": "Correo enviado realmente vía SMTP.",
+      "created_at": "2026-12-22T19:43:25.415Z"
+    },
+    {
+      "id": 1797967890082.389,
+      "to": "paulmperez25@gmail.com",
+      "subject": "Confirmación de diagnóstico TM-CITA-1974 — TallerMecánico 360",
+      "status": "SENT_SMTP",
+      "detail": "Correo enviado realmente vía SMTP.",
+      "created_at": "2026-12-22T19:31:30.082Z"
+    },
+    {
+      "id": 1797967832868.8667,
+      "to": "paulmperez25@gmail.com",
+      "subject": "[COMPRA] TM-ORD-52880 — $49.00",
+      "status": "SENT_SMTP",
+      "detail": "Correo enviado realmente vía SMTP.",
+      "created_at": "2026-12-22T19:30:32.868Z"
+    },
+    {
+      "id": 1797967832823.8218,
+      "to": "paulmperez25@gmail.com",
+      "subject": "[COMPRA] TM-ORD-66422 — $49.00",
+      "status": "SENT_SMTP",
+      "detail": "Correo enviado realmente vía SMTP.",
+      "created_at": "2026-12-22T19:30:32.823Z"
+    },
+    {
+      "id": 1797938040943.7878,
+      "to": "paulmperez25@gmail.com",
+      "subject": "Confirmación de diagnóstico TM-CITA-9917 — TallerMecánico 360",
+      "status": "SENT_SMTP",
+      "detail": "Correo enviado realmente vía SMTP.",
+      "created_at": "2026-12-22T11:14:00.943Z"
+    },
+    {
+      "id": 1797937932854.0796,
+      "to": "paulmperez25@gmail.com",
+      "subject": "[COMPRA] TM-ORD-42714 — $45.00",
+      "status": "SENT_SMTP",
+      "detail": "Correo enviado realmente vía SMTP.",
+      "created_at": "2026-12-22T11:12:12.854Z"
+    },
+    {
+      "id": 1797937930082.7915,
+      "to": "paulmperez25@gmail.com",
+      "subject": "[COMPRA] TM-ORD-37111 — $45.00",
+      "status": "SENT_SMTP",
+      "detail": "Correo enviado realmente vía SMTP.",
+      "created_at": "2026-12-22T11:12:10.082Z"
+    }
+  ]
+}
